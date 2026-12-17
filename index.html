@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Jaafar Salman — Mechatronics Engineering Technology Student. Embedded Systems, Robotics, Automation & IoT." />
+  <title>Jaafar Salman | Mechatronics Engineering</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       ANIMATED BACKGROUND (Canvas particles + blueprint grid)
+       ============================================================ -->
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+  <div class="grid-overlay" aria-hidden="true"></div>
+
+  <!-- ============================================================
+       NAVBAR (sticky glass)
+       ============================================================ -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#hero" class="logo">
+        <span class="logo-mark">JS</span>
+        <span class="logo-text">Jaafar<em>Salman</em></span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#tools">Tools</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="assets/cv.pdf" class="btn btn-ghost btn-sm" download>CV</a>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============================================================
+         1. HERO
+         ============================================================ -->
+    <section id="hero" class="hero">
+      <div class="container hero-grid">
+
+        <div class="hero-copy">
+          <div class="status-badge reveal">
+            <span class="pulse-dot"></span>
+            Open to Learning &amp; Global Opportunities • Year 1/4
+          </div>
+
+          <h1 class="hero-title reveal">
+            <span class="line">Jaafar Salman</span>
+            <span class="line gradient-text">Mechatronics Engineer <em>in the making</em></span>
+          </h1>
+
+          <p class="hero-sub reveal">
+            1st-Year Mechatronics Engineering Technology student from Iraq, building
+            at the intersection of <strong>embedded systems</strong>, <strong>robotics</strong>,
+            <strong>automation</strong>, and <strong>web-based engineering tools</strong>.
+            Disciplined, self-driven, and aiming for international engineering work.
+          </p>
+
+          <div class="hero-cta reveal">
+            <a href="#tools" class="btn btn-primary magnetic">Explore Interactive Tools</a>
+            <a href="#projects" class="btn btn-outline magnetic">View Projects</a>
+            <a href="assets/cv.pdf" class="btn btn-ghost" download>Download CV ↓</a>
+          </div>
+        </div>
+
+        <!-- Profile stat dashboard card -->
+        <aside class="hero-card glass reveal" aria-label="Profile dashboard">
+          <div class="card-head">
+            <span class="mono-tag">// PROFILE_STATUS</span>
+            <span class="led-online"></span>
+          </div>
+
+          <div class="stat-row">
+            <div class="stat">
+              <span class="stat-label">DEGREE</span>
+              <span class="stat-value">Mechatronics Tech.</span>
+            </div>
+            <div class="stat">
+              <span class="stat-label">YEAR</span>
+              <span class="stat-value">1 / 4</span>
+            </div>
+          </div>
+
+          <div class="stat-row">
+            <div class="stat">
+              <span class="stat-label">FOCUS</span>
+              <span class="stat-value">Embedded · IoT</span>
+            </div>
+            <div class="stat">
+              <span class="stat-label">LOCATION</span>
+              <span class="stat-value">Iraq 🇮🇶</span>
+            </div>
+          </div>
+
+          <div class="progress-block">
+            <div class="progress-label">
+              <span>4-Year Readiness</span>
+              <span class="mono">25%</span>
+            </div>
+            <div class="progress-bar"><span style="width:25%"></span></div>
+          </div>
+
+          <div class="card-foot mono">
+            <span>github.com/jafardawod55-cyber</span>
+            <span class="dot-sep">•</span>
+            <span>active</span>
+          </div>
+        </aside>
+
+      </div>
+    </section>
+
+    <!-- ============================================================
+         2. ABOUT + 4-YEAR ROADMAP
+         ============================================================ -->
+    <section id="about" class="section">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="eyebrow mono">01 // ABOUT</span>
+          <h2>Engineering discipline, <span class="gradient-text">compounding every year.</span></h2>
+        </header>
+
+        <div class="about-grid">
+          <div class="about-bio glass reveal">
+            <p>
+              I'm <strong>Jaafar Dawood Salman</strong>, a first-year Mechatronics Engineering
+              Technology student passionate about how software meets hardware. My current focus is
+              building strong fundamentals in circuits, mechanics, sensors &amp; actuators — while
+              shipping practical web tools that solve real engineering problems.
+            </p>
+            <p>
+              I believe in <strong>visible progress</strong>: each academic year should leave behind
+              tangible proof of skill — projects, tools, and clean repositories. This site is my
+              public engineering log, designed to grow with me from Year 1 to graduation and beyond.
+            </p>
+            <div class="bio-tags">
+              <span class="tag">#EmbeddedSystems</span>
+              <span class="tag">#Robotics</span>
+              <span class="tag">#Automation</span>
+              <span class="tag">#IoT</span>
+              <span class="tag">#WebTools</span>
+            </div>
+          </div>
+
+          <!-- 4-year roadmap timeline -->
+          <div class="roadmap glass reveal">
+            <span class="mono-tag">// ROADMAP_4_YEARS</span>
+            <ol class="timeline">
+              <li class="active">
+                <span class="t-year">YEAR 1</span>
+                <div class="t-body">
+                  <strong>Core Fundamentals</strong>
+                  <p>Circuits, mechanics, technical English, first GitHub projects &amp; interactive web tools.</p>
+                </div>
+                <span class="t-pct mono">25%</span>
+              </li>
+              <li>
+                <span class="t-year">YEAR 2</span>
+                <div class="t-body">
+                  <strong>Embedded &amp; Control</strong>
+                  <p>C/C++, Arduino, microcontrollers, control systems, sensors &amp; actuators.</p>
+                </div>
+                <span class="t-pct mono">50%</span>
+              </li>
+              <li>
+                <span class="t-year">YEAR 3</span>
+                <div class="t-body">
+                  <strong>Robotics &amp; IoT Systems</strong>
+                  <p>Real robotics builds, IoT dashboards, PCB basics, and team engineering projects.</p>
+                </div>
+                <span class="t-pct mono">75%</span>
+              </li>
+              <li>
+                <span class="t-year">YEAR 4</span>
+                <div class="t-body">
+                  <strong>Graduation &amp; Global Ready</strong>
+                  <p>Capstone project, international applications, professional portfolio.</p>
+                </div>
+                <span class="t-pct mono">100%</span>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         3. SKILLS
+         ============================================================ -->
+    <section id="skills" class="section">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="eyebrow mono">02 // SKILLS</span>
+          <h2>Technical stack <span class="gradient-text">&amp; growth map.</span></h2>
+        </header>
+
+        <div class="skills-grid">
+
+          <!-- Engineering Fundamentals -->
+          <article class="skill-card glass reveal">
+            <div class="skill-head">
+              <span class="skill-icon">⚙️</span>
+              <h3>Engineering Fundamentals</h3>
+            </div>
+            <ul class="skill-list">
+              <li>
+                <div class="sk-row"><span>Circuits &amp; Ohm's Law</span><span class="mono">70%</span></div>
+                <div class="progress-bar"><span style="width:70%"></span></div>
+              </li>
+              <li>
+                <div class="sk-row"><span>Mechanics</span><span class="mono">45%</span></div>
+                <div class="progress-bar"><span style="width:45%"></span></div>
+              </li>
+              <li>
+                <div class="sk-row"><span>Sensors &amp; Actuators</span><span class="mono">40%</span></div>
+                <div class="progress-bar"><span style="width:40%"></span></div>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Programming & Tools -->
+          <article class="skill-card glass reveal">
+            <div class="skill-head">
+              <span class="skill-icon">💻</span>
+              <h3>Programming &amp; Tools</h3>
+            </div>
+            <ul class="skill-list">
+              <li>
+                <div class="sk-row"><span>HTML5 / CSS3 / JavaScript</span><span class="mono">65%</span></div>
+                <div class="progress-bar"><span style="width:65%"></span></div>
+              </li>
+              <li>
+                <div class="sk-row"><span>Git &amp; GitHub</span><span class="mono">55%</span></div>
+                <div class="progress-bar"><span style="width:55%"></span></div>
+              </li>
+              <li>
+                <div class="sk-row"><span>C / C++ &amp; Arduino</span><span class="mono">30%</span></div>
+                <div class="progress-bar"><span style="width:30%"></span></div>
+              </li>
+              <li>
+                <div class="sk-row"><span>AI-Assisted Development</span><span class="mono">75%</span></div>
+                <div class="progress-bar"><span style="width:75%"></span></div>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Languages -->
+          <article class="skill-card glass reveal">
+            <div class="skill-head">
+              <span class="skill-icon">🌐</span>
+              <h3>Languages</h3>
+            </div>
+            <ul class="skill-list">
+              <li>
+                <div class="sk-row"><span>Arabic (Native)</span><span class="mono">100%</span></div>
+                <div class="progress-bar"><span style="width:100%"></span></div>
+              </li>
+              <li>
+                <div class="sk-row"><span>English (Technical)</span><span class="mono">60%</span></div>
+                <div class="progress-bar"><span style="width:60%"></span></div>
+              </li>
+            </ul>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         4. INTERACTIVE TOOLS (tabbed mini-apps)
+         ============================================================ -->
+    <section id="tools" class="section">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="eyebrow mono">03 // TOOLS</span>
+          <h2>Interactive <span class="gradient-text">engineering tools.</span></h2>
+          <p class="section-sub">Real, working mini-apps — built with vanilla web tech, no frameworks.</p>
+        </header>
+
+        <div class="tools-tabs reveal">
+          <button class="tab active" data-tab="ohms">Ohm's Law</button>
+          <button class="tab" data-tab="led">LED Resistor</button>
+          <button class="tab" data-tab="iot">IoT Dashboard</button>
+        </div>
+
+        <!-- TOOL 1: OHM'S LAW -->
+        <div class="tool-panel glass active" id="tab-ohms">
+          <div class="tool-head">
+            <span class="mono-tag">// TOOL_01 :: OHM_POWER</span>
+            <h3>Ohm's Law &amp; Power Calculator</h3>
+            <p>Enter any <strong>two</strong> known values — the rest are computed instantly.</p>
+          </div>
+
+          <div class="tool-body ohm-grid">
+            <div class="field">
+              <label for="ohm-v">Voltage (V) <em>volts</em></label>
+              <input type="number" id="ohm-v" placeholder="e.g. 12" step="any" />
+            </div>
+            <div class="field">
+              <label for="ohm-i">Current (I) <em>amps</em></label>
+              <input type="number" id="ohm-i" placeholder="e.g. 2" step="any" />
+            </div>
+            <div class="field">
+              <label for="ohm-r">Resistance (R) <em>ohms</em></label>
+              <input type="number" id="ohm-r" placeholder="e.g. 6" step="any" />
+            </div>
+            <div class="field">
+              <label for="ohm-p">Power (P) <em>watts</em></label>
+              <input type="number" id="ohm-p" placeholder="auto" step="any" />
+            </div>
+          </div>
+
+          <div class="tool-output">
+            <span class="mono-tag">// OUTPUT</span>
+            <p class="output-line" id="ohm-output">Enter any two values to compute the rest.</p>
+          </div>
+        </div>
+
+        <!-- TOOL 2: LED RESISTOR -->
+        <div class="tool-panel glass" id="tab-led">
+          <div class="tool-head">
+            <span class="mono-tag">// TOOL_02 :: LED_RESISTOR</span>
+            <h3>LED Current-Limiting Resistor Calculator</h3>
+            <p>Finds the exact resistor and the nearest standard value, with wattage safety check.</p>
+          </div>
+
+          <div class="tool-body led-grid">
+            <div class="field">
+              <label for="led-vs">Supply Voltage <em>V</em></label>
+              <input type="number" id="led-vs" value="5" step="any" />
+            </div>
+
+            <div class="field">
+              <label for="led-vf">LED Forward Voltage <em>V</em></label>
+              <input type="number" id="led-vf" value="2.0" step="any" />
+              <div class="led-presets">
+                <button data-vf="1.8" data-color="Red">Red</button>
+                <button data-vf="2.2" data-color="Green">Green</button>
+                <button data-vf="3.2" data-color="Blue">Blue</button>
+                <button data-vf="3.3" data-color="White">White</button>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="led-i">Desired Current <em>mA</em></label>
+              <input type="number" id="led-i" value="20" step="any" />
+            </div>
+          </div>
+
+          <div class="tool-output">
+            <span class="mono-tag">// RESULT</span>
+            <p class="output-line" id="led-output">Adjust the values to compute the resistor.</p>
+          </div>
+        </div>
+
+        <!-- TOOL 3: IOT DASHBOARD -->
+        <div class="tool-panel glass" id="tab-iot">
+          <div class="tool-head">
+            <span class="mono-tag">// TOOL_03 :: SIMULATED_TELEMETRY</span>
+            <div class="iot-head-row">
+              <h3>Simulated Live IoT / Sensor Dashboard</h3>
+              <button class="btn btn-sm btn-primary" id="iot-toggle">▶ Start</button>
+            </div>
+            <p>Simulated mechatronics sensor telemetry — runs in your browser, no hardware needed.</p>
+          </div>
+
+          <div class="iot-grid">
+            <div class="metric-card">
+              <span class="metric-label">Motor RPM</span>
+              <span class="metric-value mono" id="m-rpm">0</span>
+              <div class="mini-bar"><span id="bar-rpm"></span></div>
+            </div>
+            <div class="metric-card">
+              <span class="metric-label">Temperature °C</span>
+              <span class="metric-value mono" id="m-temp">0</span>
+              <div class="mini-bar"><span id="bar-temp"></span></div>
+            </div>
+            <div class="metric-card">
+              <span class="metric-label">Voltage V</span>
+              <span class="metric-value mono" id="m-volt">0</span>
+              <div class="mini-bar"><span id="bar-volt"></span></div>
+            </div>
+            <div class="metric-card">
+              <span class="metric-label">Distance cm</span>
+              <span class="metric-value mono" id="m-dist">0</span>
+              <div class="mini-bar"><span id="bar-dist"></span></div>
+            </div>
+          </div>
+
+          <div class="iot-chart-wrap">
+            <canvas id="iot-chart" height="180"></canvas>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================================================
+         5. PROJECTS (filterable + modal)
+         ============================================================ -->
+    <section id="projects" class="section">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="eyebrow mono">04 // PROJECTS</span>
+          <h2>Engineering <span class="gradient-text">showcase.</span></h2>
+          <p class="section-sub">Starter projects from Year 1 — grow this list every semester.</p>
+        </header>
+
+        <div class="filter-bar reveal" id="filter-bar">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="webtools">Web Tools</button>
+          <button class="filter-btn" data-filter="embedded">Embedded / Arduino</button>
+          <button class="filter-btn" data-filter="iot">IoT Simulation</button>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <!-- Project cards injected by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         6. CONTACT
+         ============================================================ -->
+    <section id="contact" class="section">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="eyebrow mono">05 // CONTACT</span>
+          <h2>Let's <span class="gradient-text">build something.</span></h2>
+          <p class="section-sub">Open to internships, collaborations, and honest feedback.</p>
+        </header>
+
+        <div class="contact-grid">
+          <!-- Contact cards -->
+          <div class="contact-cards reveal">
+            <div class="contact-card glass">
+              <span class="c-icon">✉️</span>
+              <div class="c-body">
+                <span class="c-label">Email</span>
+                <span class="c-value">jafardawod55@gmail.com</span>
+              </div>
+              <button class="copy-btn" data-copy="jafardawod55@gmail.com" title="Copy email">Copy</button>
+            </div>
+
+            <a class="contact-card glass" href="https://github.com/jafardawod55-cyber" target="_blank" rel="noopener">
+              <span class="c-icon">🐙</span>
+              <div class="c-body">
+                <span class="c-label">GitHub</span>
+                <span class="c-value">jafardawod55-cyber</span>
+              </div>
+              <span class="c-arrow">→</span>
+            </a>
+
+            <a class="contact-card glass" href="#" target="_blank" rel="noopener">
+                            <span class="c-icon">💼</span>
+              <div class="c-body">
+                <span class="c-label">LinkedIn</span>
+                <span class="c-value">Add your LinkedIn link</span>
+              </div>
+              <span class="c-arrow">→</span>
+            </a>
+
+            <div class="contact-card glass">
+              <span class="c-icon">📍</span>
+              <div class="c-body">
+                <span class="c-label">Location</span>
+                <span class="c-value">Iraq — Open to Global</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact form (demo) -->
+          <form class="contact-form glass reveal" id="contact-form" novalidate>
+            <span class="mono-tag">// CONTACT_FORM :: DEMO</span>
+            <div class="field">
+              <label for="cf-name">Name</label>
+              <input type="text" id="cf-name" required placeholder="Your name" />
+            </div>
+            <div class="field">
+              <label for="cf-email">Email</label>
+              <input type="email" id="cf-email" required placeholder="you@example.com" />
+            </div>
+            <div class="field">
+              <label for="cf-msg">Message</label>
+              <textarea id="cf-msg" rows="5" required placeholder="Your message..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary magnetic">Send Message</button>
+            <p class="form-note mono">UI-ready demo — connect to Formspree for live delivery.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+ </main>
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© 2026 Jaafar Dawood Salman</span>
+      <span class="dot-sep">•</span>
+      <span>Built for Engineering Excellence</span>
+    </div>
+  </footer>
+
+  <!-- ============================================================
+       PROJECT MODAL
+       ============================================================ -->
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-card glass" role="dialog" aria-modal="true">
+      <button class="modal-close" data-close aria-label="Close">✕</button>
+      <div id="modal-content"></div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast"></div>
+
+  <!-- Script -->
+  <script src="script.js"></script>
+</body>
+</html>
